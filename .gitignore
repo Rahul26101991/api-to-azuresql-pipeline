@@ -1,0 +1,28 @@
+# Secrets & local environment files
+.env
+*.env
+terraform.tfvars
+*.tfvars.json
+*.auto.tfvars
+
+# Terraform state & local working directory
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
